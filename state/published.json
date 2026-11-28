@@ -4227,6 +4227,142 @@
       "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5Bnmb51bCpMRWf4zK44EAxynx1ZkdRdt50e9dgjWwDxUqFP1GiC9UC1aPz5W7ijNewAZ0L4F5hqx_caeD1XRCfmkFVbKnFArhfHoYHw77NLU33YIcgD2VAsuz1bpd7FzDV8EO4jPhYRjIPdrryhxSm4tTObecvNgosI0B1O8L8A23WrenKf4f",
       "publicado_em": "2026-11-28T08:31:17.575689+00:00",
       "dry_run": false
+    },
+    {
+      "site": "novimz",
+      "fonte": "sociedade",
+      "titulo_original": "Frelimo alerta para inimigo que usa \"metáforas\" para propalar promessas - Notícias ao Minuto",
+      "titulo_post": "Frelimo Alerta para Discursos Ilusórios e Promessas Políticas",
+      "slug": "frelimo-alerta-para-discursos-ilusorios-e-promessas-politicas",
+      "categoria_id": 3,
+      "publicado_em": "2026-11-28T17:00:17.171032+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "novimz",
+      "fonte": "mznews",
+      "titulo_original": "Sahara: Senegal, São Vicente e Granadinas e Santa Lúcia reafirmam apoio à integridade territorial de Marrocos",
+      "titulo_post": "Sahara: Senegal e Caraíbas Apoiam Integridade de Marrocos",
+      "slug": "sahara-senegal-e-caraibas-apoiam-integridade-de-marrocos",
+      "categoria_id": 5,
+      "publicado_em": "2026-11-28T17:01:07.704930+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "novimz",
+      "fonte": "mozentretenimento",
+      "titulo_original": "Iveth actua na sede das Nações Unidas em Genebra perante diplomatas e embaixadores",
+      "titulo_post": "Iveth Leva o Rap Moçambicano à Sede da ONU em Genebra",
+      "slug": "iveth-leva-o-rap-mocambicano-a-sede-da-onu-em-genebra",
+      "categoria_id": 7,
+      "publicado_em": "2026-11-28T17:03:03.250174+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "novimz",
+      "fonte": "sociedade",
+      "titulo_original": "Programa de Competências Para Emprego e Transformação Económica em Moçambique - Diario Economico",
+      "titulo_post": "Programa de Competências Impulsiona Emprego em Moçambique",
+      "slug": "programa-de-competencias-impulsiona-emprego-em-mocambique",
+      "categoria_id": 4,
+      "publicado_em": "2026-11-28T17:04:05.313750+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "novimz",
+      "fonte": "bbc_portuguese",
+      "titulo_original": "Erika Cheung, a jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes na Theranos",
+      "titulo_post": "Como a Ética de uma Jovem Derrubou uma Fraude Bilionária",
+      "slug": "como-a-etica-de-uma-jovem-derrubou-uma-fraude-bilionaria",
+      "categoria_id": 5,
+      "publicado_em": "2026-11-28T17:04:45.844516+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "novimz",
+      "fonte": "sociedade",
+      "titulo_original": "Energia Para Transformar: O Impacto do Uso Produtivo no Caminho Para a Transicção Energética em Moçambique - Diario Economico",
+      "titulo_post": "Energia Produtiva Acelera a Transição Económica em Moçambique",
+      "slug": "energia-produtiva-acelera-a-transicao-economica-em-mocambique",
+      "categoria_id": 4,
+      "publicado_em": "2026-11-28T17:06:36.067489+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "novimz",
+      "fonte": "sociedade",
+      "titulo_original": "Mambinhas vão defrontar o Brasil nos 16 avos-de-final - O País - A verdade como notícia",
+      "titulo_post": "Mambinhas Enfrentam o Brasil nos 16 Avos de Final",
+      "slug": "mambinhas-enfrentam-o-brasil-nos-16-avos-de-final",
+      "categoria_id": 2,
+      "publicado_em": "2026-11-28T17:08:14.747850+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "panorama",
+      "fonte": "sociedade",
+      "titulo_original": "Moçambique Resgata Mais de Mil Meninas de Casamentos Prematuros",
+      "titulo_post": "Moçambique Resgata Mais de Mil Meninas de Casamentos Prematuros",
+      "slug": "mocambique-resgata-mais-de-mil-meninas-de-casamentos-prematuros",
+      "categoria_id": 31,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrJahoWw_S6nDcIsyTB4yLdu7sRYqw0zhy_85-GdW6hbRkGwVt7Uhq8BlLANtxu5ea06pGouIonW7FOsLnj896NZPZW9gS4GnFp83ATGmHywf2qH08VisSWchwBiwdwzxHgV1MtnIqqQ7K0WA3b_HPwEFdcPSAgAcocsg08u9hSM11XtfY-Ol-iAxyXp0K",
+      "publicado_em": "2026-11-28T17:10:21.759949+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "panorama",
+      "fonte": "politica",
+      "titulo_original": "Moçambique Moderniza Estado com Nova Lei da Administração Pública",
+      "titulo_post": "Moçambique Moderniza Estado com Nova Lei da Administração Pública",
+      "slug": "mocambique-moderniza-estado-com-nova-lei-da-administracao-publica",
+      "categoria_id": 33,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFehW49X72cfOSOCgQWMrH6m1ewl5sAukCj33ljDt_YMhvMnuqcnaNsuBHn2qJuZgLiDlzS6qaZ_XoVewKseH1lIZZgvr7Qe172o861SiSxuuY8JIctm7FNgZhFBsWN6VSR7jQzfB22TGm3rAnNhKLAbr93c8wXEPATHwEZRLgmsz7V7cTreW_JkXOY9NaqwpP0odO2pglMSjcplYvW",
+      "publicado_em": "2026-11-28T17:12:54.097124+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "panorama",
+      "fonte": "mundo",
+      "titulo_original": "Tribunal Rejeita Bloqueio da Argentina a Petróleo nas Malvinas",
+      "titulo_post": "Tribunal Rejeita Bloqueio da Argentina a Petróleo nas Malvinas",
+      "slug": "tribunal-rejeita-bloqueio-da-argentina-a-petroleo-nas-malvinas",
+      "categoria_id": 35,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt-gPYFIAZpGmyHASMk1EqZaXN2VPSfztJhI-Z51dxIw8pTm6u-T1sfKAAbX3WV67y9IR2VChPp8XOuVAx49cMroJLPXwk9a8mcKgewTHwtAVJQJr-e8rv-hK7K33bhsY0jxCRQurtphKnk_tqq5Y_ZXFPZRhe_oFNiD0xOt-3V7mjCe73DKWRu70-F1cARH3TU69GbDep5dELTO4BnOjTrkaDnpv9FJVMZ6ZnE6htTQ==",
+      "publicado_em": "2026-11-28T17:15:00.913220+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "waydigital",
+      "fonte": "biotecnologia",
+      "titulo_original": "Minicérebros no Espaço Revelam Segredos Inéditos do Alzheimer",
+      "titulo_post": "Minicérebros no Espaço Revelam Segredos Inéditos do Alzheimer",
+      "slug": "minicerebros-no-espaco-revelam-segredos-ineditos-do-alzheimer",
+      "categoria_id": 8,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy6GkKis0szbyd7nfkOaRwA14h6iQocfBw1BGKlakgom8Qbuc5xvbf96H22P8VJuDedmwg0PeyCf53cHnTQ-7os_nsy08z43GeTn_nN0DOJf0LmFjaEmJUbRYahlDxf1ud-McEGzUQBopVJ0y09yRJv_oVMPbYGjGGF5Io98NpsImApkv1b1w=",
+      "publicado_em": "2026-11-28T17:19:02.747980+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "cninema",
+      "fonte": "criticas_de_filmes",
+      "titulo_original": "Crítica: Feito Pipa Emociona com Laço Entre Avó e Neto",
+      "titulo_post": "Crítica: Feito Pipa Emociona com Laço Entre Avó e Neto",
+      "slug": "critica-feito-pipa-emociona-com-laco-entre-avo-e-neto",
+      "categoria_id": 2,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbDcNEjQuhLSbNN6kWrX-Qzu773FK-iFziDuP68T0hAB9pG0Jgv5dh8GTONWzDQqqvCiiPVBwb7-bzy_vsayc1T-7LxQ2T76VC55mj0T5wDUYDQDjwhkis8wnCwNIYoNqPXWSL47acLOO-X3Y1yGWSNVizO-il5CeQl7l4UQ==",
+      "publicado_em": "2026-11-28T17:19:57.201596+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "cninema",
+      "fonte": "listas_e_rankings",
+      "titulo_original": "Os Melhores Filmes de 2026 Segundo a Cahiers du Cinéma",
+      "titulo_post": "Os Melhores Filmes de 2026 Segundo a Cahiers du Cinéma",
+      "slug": "os-melhores-filmes-de-2026-segundo-a-cahiers-du-cinema",
+      "categoria_id": 4,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOtzuk30aHZ7-QCKbm68P2W-oiw4Lfj3u94_aT9dhFFrHKTESGuE-ESXZ4ECmbXfcp_IzPOrgRkRKFYTDK7i57-8IrJ_dhaxREJt_FNO1Ey9MrRhYKIHQCeaaq0EsPliRqEo9pCPubY2MT0-0sltvbuff7P5XJGFkLF4c5scAl1cfHNek05AYXL6C3IdAuxrlfM1MZRewUT9eG_EIlJrtwtKr4uUAkKc41bOLnpvQS6N5wjT3YXnU=",
+      "publicado_em": "2026-11-28T17:21:47.840504+00:00",
+      "dry_run": false
     }
   ]
 }
