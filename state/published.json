@@ -1,197 +1,6 @@
 {
   "publicados": [
     {
-      "site": "novimz",
-      "fonte": "sociedade",
-      "titulo_original": "Moçambique apreende 9 900 toneladas de cereais à Companhia Industrial da Matola - Correio da Manhã",
-      "titulo_post": "Apreensão de Cereais na Matola Alerta Mercado Moçambicano",
-      "slug": "apreensao-de-cereais-na-matola-alerta-mercado-mocambicano",
-      "categoria_id": 4,
-      "publicado_em": "2026-11-16T15:23:39.024592+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "novimz",
-      "fonte": "mznews",
-      "titulo_original": "Colaboradores do UBA recolhem meia tonelada de resíduos recolhida na Costa do Sol no âmbito do Movimento da Acção Climática",
-      "titulo_post": "UBA Recolhe Meia Tonelada de Lixo na Praia da Costa do Sol",
-      "slug": "uba-recolhe-meia-tonelada-de-lixo-na-praia-da-costa-do-sol",
-      "categoria_id": 6,
-      "publicado_em": "2026-11-16T15:24:27.267643+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "novimz",
-      "fonte": "sociedade",
-      "titulo_original": "Moçambique aprova Regulamento da Lei do Caju - AICEP",
-      "titulo_post": "Moçambique aprova Novo Regulamento da Lei do Caju",
-      "slug": "mocambique-aprova-novo-regulamento-da-lei-do-caju",
-      "categoria_id": 4,
-      "publicado_em": "2026-11-16T15:25:50.011732+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "novimz",
-      "fonte": "sociedade",
-      "titulo_original": "Desnutrição afeta 37% dos moçambicanos, com 40% em regiões do norte - Notícias ao Minuto",
-      "titulo_post": "Desnutrição Crónica em Moçambique Atinge Níveis Críticos no Norte",
-      "slug": "desnutricao-cronica-em-mocambique-atinge-niveis-criticos-no-norte",
-      "categoria_id": 3,
-      "publicado_em": "2026-11-16T15:28:46.839992+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "panorama",
-      "fonte": "tecnologia",
-      "titulo_original": "Boom da IA desafia redes eletricas e amplia custos de data centers",
-      "titulo_post": "Boom da IA desafia redes eletricas e amplia custos de data centers",
-      "slug": "boom-da-ia-desafia-redes-eletricas-e-amplia-custos-de-data-centers",
-      "categoria_id": 34,
-      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyP_Pzv-z6NUWvE8IRweMjDfgtIOoEf1bZxY3ZnR2rMUpTd-cn8Y5yyo_mqejxMCZdARZeWx8ge6nHAP7VTKyR3pf5UXIlEYlYpPwEPJ-8D00ZsG-YaiiasyOBn89hToujd93DgcJvkUFV0PEZ_uwTKp109pqyNH9bFh9daNTDpwPN1a7w",
-      "publicado_em": "2026-11-16T15:32:16.842326+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "saudemz",
-      "fonte": "hiv_sida",
-      "titulo_original": "HIV em Moçambique: Avanços na Prevenção Combinada e Acesso ao TARV",
-      "titulo_post": "HIV em Moçambique: Avanços na Prevenção Combinada e Acesso ao TARV",
-      "slug": "hiv-em-mocambique-avancos-na-prevencao-combinada-e-acesso-ao-tarv",
-      "categoria_id": 9,
-      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMY49qIxdbPySt2kHPDfwmMTT1s0A88kZ3eWbmgK4_2ZawBSlrl4D1C0TO1ZdU9TWkzJ9i7Zqp8l_LFIHvYpxKt8kjoJFst1ZaYSVbPDaog-WDedm4Y9GiTT9IowwmXZgFAxzjA7edmS-o4Ug8yN5jV5SgVkYF9ceJ5Qeg1h43wvAb1OEh3xEBouDi-K038dkCUnA4NTapWPnDwZ9Nk38O",
-      "publicado_em": "2026-11-16T15:35:43.523930+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "saudemz",
-      "fonte": "saude_geral",
-      "titulo_original": "Hipertensão em Moçambique: Rastreio e Cuidados de Prevenção",
-      "titulo_post": "Hipertensão em Moçambique: Rastreio e Cuidados de Prevenção",
-      "slug": "hipertensao-em-mocambique-rastreio-e-cuidados-de-prevencao",
-      "categoria_id": 11,
-      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMbWE_X390WQXvWrijncJBCdnFiFegsS-ElThVXMA3kx4pCeYy9w1gk5ceQE9VJtZD4fwwNq4t6FE_r1t4HQQUKawnCin3D6DNinPbuQMoExMRcWnMe6Bf1nELF09NYKItU9jomGOOMuHgKbXV2XWLbpbtcvL0vIHw4jh-ZBfbsfltoMMtZJtHFweCLm6CQiA3-LcjvEnpQ8tjK0yhYgL9QLVUtJF-",
-      "publicado_em": "2026-11-16T15:37:14.228091+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "waydigital",
-      "fonte": "inteligencia_artificial",
-      "titulo_original": "Alibaba Lança Qwen4-Max: O Novo Gigante da Inteligência Artificial",
-      "titulo_post": "Alibaba Lança Qwen4-Max: O Novo Gigante da Inteligência Artificial",
-      "slug": "alibaba-lanca-qwen4-max-o-novo-gigante-da-inteligencia-artificial",
-      "categoria_id": 6,
-      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrT40h-iWDAIkVWNsoG-7gurnaWQWuKiJp4PSLwmPTmNG7UXSsv6z9t01ASEDCkvEr_lolWA8dH9m1TAMpSuwPd4TH031ORnORK_WgjW6mycMA_LtyfcpKdXH0ZBywTYCeelrQ5tuNXC_PWBXzKgA5PnsBAVAz",
-      "publicado_em": "2026-11-16T15:38:26.424160+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "cninema",
-      "fonte": "cinema_portugues_e_lusofono",
-      "titulo_original": "Caminhos do Cinema Português Arranca em Coimbra",
-      "titulo_post": "Caminhos do Cinema Português Arranca em Coimbra",
-      "slug": "caminhos-do-cinema-portugues-arranca-em-coimbra",
-      "categoria_id": 7,
-      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0YePTqwusokx5L5LY8MX4EtCby1221Oq9KY2lqYFIYm1vC48Sxi21JdyMeEd218wJBEGJSal7gZs1Trkl4bumXxtg1Vw332jOrTCEGUpaGVCdaGnPTJyat8h_05U8Xt6BAUwJYWfj4gY-qjRyu73SUB0Ml2QVaGGwiMmfjJt9Xcoj9bc0coH7EFz3qt3dHyVxm1zdLb6GJuh08L0gX6ksAQu5xOwy",
-      "publicado_em": "2026-11-16T15:43:47.224287+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "cninema",
-      "fonte": "classicos_do_cinema",
-      "titulo_original": "A Doce Vida: A Obra-Prima de Fellini e o Seu Impacto Histórico",
-      "titulo_post": "A Doce Vida: A Obra-Prima de Fellini e o Seu Impacto Histórico",
-      "slug": "a-doce-vida-a-obra-prima-de-fellini-e-o-seu-impacto-historico",
-      "categoria_id": 8,
-      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxOrAFqAtccRswhPgRvWSehNe0-YRHlHZsm2iSUGp0vU499wT-ICCQWgZlnQTGzbgPzJ5IFGsL_83RL4lkCVsHogzTfuVcRc5oC9wKqL14cqrZf5-FOWDy2DMYsW4vKzPKl65ASaaWTFFKohP6gbD6DfH9KsNmgs9eKarZia_jJeAK3JF0hgFzkAb4RBiuS6C2NY0S-hPV2HY_MbfhWl4kYU6xABle_KScq_Ry1Z5QTrRvMw0GFbr6acLjrpNXgWRs5EiUY5GfjXwDB1yuuMfM",
-      "publicado_em": "2026-11-16T15:44:34.703507+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "jeitoauto",
-      "fonte": "lancamentos",
-      "titulo_original": "Jetour G700 estreia no Brasil: SUV híbrido de 905 cv por R$ 469.900",
-      "titulo_post": "Jetour G700 estreia no Brasil: SUV híbrido de 905 cv por R$ 469.900",
-      "slug": "jetour-g700-estreia-no-brasil-suv-hibrido-de-905-cv",
-      "categoria_id": 26,
-      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMsMfA5m7RAWDsGIMuutktcvkHHh4kuidDODmH8gpf5q0ebybeBz4y-7XkKswv1QushW0_1zRPSxChZ_t6gcgxFdf9whvSflgXzhEx2FloTE5rPCdRu3TEYAFINpeiePrwG7x5oHOd3u_fhvcONahlpk5EFP7VE2RS87vNTHRjbAe79UMHhLKK6JCJts9JhKkH8-g3ZdMw9w==",
-      "publicado_em": "2026-11-16T15:46:38.742830+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "jeitoauto",
-      "fonte": "mecanica",
-      "titulo_original": "Recall da Ram 2500 por falha nos freios ABS alerta motoristas",
-      "titulo_post": "Recall da Ram 2500 por falha nos freios ABS alerta motoristas",
-      "slug": "recall-da-ram-2500-por-falha-nos-freios-abs-alerta-motoristas",
-      "categoria_id": 28,
-      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPqB4Y95AIljzIA3MrgPbt3ZY68rliP_ciscuBIxVtY4o72ktsxos3Vmtj96mQ1zh1YAnAPbITlvevRbfa1zEHcm4iStOoUgVIVCbaOY_roCcoRkJo5PuMlMxWVnLo0PLdCmDTvFzdhNsswnW0O-Q5m_Yua3vFbR4vcuK_XnvXsJcM0uuJ5CBasVzjMoIuQfqb5kvfC3lAoI_t5_pVKXZhBX9JGX_bnGIeG1cSAmYHe6H0ZDfu2-fa0XXB7cIxSkmKby1mLkP1qKBTm7-LKCgYRv7ao9A=",
-      "publicado_em": "2026-11-16T15:48:47.112498+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "novimz",
-      "fonte": "bbc_portuguese",
-      "titulo_original": "Clientes relatam problemas no acesso aos serviços de grandes bancos dos EUA: o que se sabe",
-      "titulo_post": "Falhas no Internet Banking Afectam Milhares de Clientes nos EUA",
-      "slug": "falhas-no-internet-banking-afectam-milhares-de-clientes-nos-eua",
-      "categoria_id": 5,
-      "publicado_em": "2026-11-17T00:06:56.614289+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "novimz",
-      "fonte": "sociedade",
-      "titulo_original": "As Nossas Promessas às Crianças - Unicef",
-      "titulo_post": "Promessas às Crianças: O Desafio de Garantir Futuro",
-      "slug": "promessas-as-criancas-o-desafio-de-garantir-futuro",
-      "categoria_id": 3,
-      "publicado_em": "2026-11-17T00:07:44.049489+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "novimz",
-      "fonte": "sociedade",
-      "titulo_original": "Praça Pública - DW - 16 de Novembro de 2026 - DW.com",
-      "titulo_post": "Debate Cívico em Moçambique: A Voz dos Cidadãos Ganha Força",
-      "slug": "debate-civico-em-mocambique-a-voz-dos-cidadaos-ganha-forca",
-      "categoria_id": 3,
-      "publicado_em": "2026-11-17T00:08:23.726658+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "panorama",
-      "fonte": "sociedade",
-      "titulo_original": "Moçambique lança nova estratégia escolar contra a desnutrição",
-      "titulo_post": "Moçambique lança nova estratégia escolar contra a desnutrição",
-      "slug": "mocambique-lanca-nova-estrategia-escolar-contra-a-desnutricao",
-      "categoria_id": 31,
-      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd2d0KhaJpASgBKjHKz8N84BQz_Fvg_zk0LB2wuLB14I3Fff4Upg0DSCzRVXQM5GI6tctkdWxE4Zv_Eeu6ZkZ-GxiSDe5p8f8O7oscICjcABMwHHsFZ_DNqj8DXG4=",
-      "publicado_em": "2026-11-17T00:09:44.637045+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "panorama",
-      "fonte": "tecnologia",
-      "titulo_original": "Novo sensor dispensa baterias e capta energia da fiação",
-      "titulo_post": "Novo sensor dispensa baterias e capta energia da fiação",
-      "slug": "novo-sensor-dispensa-baterias-e-capta-energia-da-fiacao",
-      "categoria_id": 34,
-      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGioHLb22KLpnNFEIIqIhuMR8Ywoz46lela3u3Vcjb8cvLiZWKFomsNHDYntqj3vjAuRPiqPceaCQqQVdBf1nZQIS5Jk9bVlb9jSg7i99RZscsKCLUq5X5-mF7SCxZhFaW9MHIcgTsYECqoMIz7ors7JC8cCx4hGYl7Yyx_lX5YjPCz2hsP6uV0ypHaeQTgJJojUjluXfAd6g==",
-      "publicado_em": "2026-11-17T00:11:57.974100+00:00",
-      "dry_run": false
-    },
-    {
-      "site": "panorama",
-      "fonte": "mundo",
-      "titulo_original": "Acordo Europeu Preve Envio de Migrantes Rejeitados para Ruanda",
-      "titulo_post": "Acordo Europeu Preve Envio de Migrantes Rejeitados para Ruanda",
-      "slug": "acordo-europeu-preve-envio-de-migrantes-rejeitados-para-ruanda",
-      "categoria_id": 35,
-      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoDV3NQsd_znt8P0WUQrOJDrzxnKMSEgcoM2XQLOC3jxpkJGCx-_hw9JN_2i-zzYwgP7kpIkVrCb059lnj7yjIdx8V7yGc0rjvr-CVP_-jd9uxm96Q9H8gZik=",
-      "publicado_em": "2026-11-17T00:12:46.599339+00:00",
-      "dry_run": false
-    },
-    {
       "site": "saudemz",
       "fonte": "saude_materno_infantil",
       "titulo_original": "Saúde Materno-Infantil: Moçambique Reforça Cuidados Pré-Natais",
@@ -4362,6 +4171,113 @@
       "categoria_id": 4,
       "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOtzuk30aHZ7-QCKbm68P2W-oiw4Lfj3u94_aT9dhFFrHKTESGuE-ESXZ4ECmbXfcp_IzPOrgRkRKFYTDK7i57-8IrJ_dhaxREJt_FNO1Ey9MrRhYKIHQCeaaq0EsPliRqEo9pCPubY2MT0-0sltvbuff7P5XJGFkLF4c5scAl1cfHNek05AYXL6C3IdAuxrlfM1MZRewUT9eG_EIlJrtwtKr4uUAkKc41bOLnpvQS6N5wjT3YXnU=",
       "publicado_em": "2026-11-28T17:21:47.840504+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "novimz",
+      "fonte": "bbc_portuguese",
+      "titulo_original": "Netanyahu propõe governo rotativo com Eisenkot de primeiro-ministro no início",
+      "titulo_post": "Proposta de Governo Rotativo Marca Negociações Políticas em Israel",
+      "slug": "proposta-de-governo-rotativo-marca-negociacoes-politicas-em-israel",
+      "categoria_id": 5,
+      "publicado_em": "2026-11-28T23:48:31.671506+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "novimz",
+      "fonte": "mozentretenimento",
+      "titulo_original": "Michel William lança “Lenha na Fogueira” com vídeo produzido através da IA",
+      "titulo_post": "Michel William Inova com Vídeo de IA em Lenha na Fogueira",
+      "slug": "michel-william-inova-com-video-de-ia-em-lenha-na-fogueira",
+      "categoria_id": 7,
+      "publicado_em": "2026-11-28T23:49:20.623281+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "novimz",
+      "fonte": "bbc_portuguese",
+      "titulo_original": "Por que clínica dedicada a reavaliar diagnósticos de TDAH e autismo está gerando controvérsias",
+      "titulo_post": "Clínica reavalia diagnósticos de TDAH e autismo e gera debate",
+      "slug": "clinica-reavalia-diagnosticos-de-tdah-e-autismo-e-gera-debate",
+      "categoria_id": 9,
+      "publicado_em": "2026-11-28T23:50:09.087236+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "panorama",
+      "fonte": "politica",
+      "titulo_original": "Moçambique e Austrália Reforçam Parceria no Sector Mineiro",
+      "titulo_post": "Moçambique e Austrália Reforçam Parceria no Sector Mineiro",
+      "slug": "mocambique-e-australia-reforcam-parceria-no-sector-mineiro",
+      "categoria_id": 33,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFs0NMTS1p1_3xB9NHUxenCqKkh9DvwaX5NlLkAKMLNgwiyCMSspyHcQkCnURhRXgg3RT1anh5ngvBN_YVK5dj4jhGqMYY2_sUj_ASt9HPbmxLWtehb8AY9nfHYjCb9yr7C7ZviLWeyUU45A8Nuhku88OQtP-Ky8oJG2bn9D444QLJ1CmS9UDcqGE23CKPm7TcE37H6BeHrWh8GR6Zz6FYC-9F0iqp",
+      "publicado_em": "2026-11-28T23:52:45.094003+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "saudemz",
+      "fonte": "malaria",
+      "titulo_original": "Malária em Moçambique: Prevenção, Sintomas e Cuidados no Dia a Dia",
+      "titulo_post": "Malária em Moçambique: Prevenção, Sintomas e Cuidados no Dia a Dia",
+      "slug": "malaria-em-mocambique-prevencao-sintomas-e-cuidados-no-dia-a-dia",
+      "categoria_id": 8,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr3-wXhzE5YYYXTINdfvnZ1MNxXF2U7nX9UVPXGB_LH0T9Oi59bW8SwLatNJrPI-DAcb1NRKrvvR_txslvZib7Iik_WcK64nlPez2bdbI5JjNg006U8kPvFouuJ24WoN1-1shD5OM1e6mVmkibtrnJaLHhICUkREMLI3-faPXjB2H1kjQI8rGxELQP",
+      "publicado_em": "2026-11-28T23:55:55.692417+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "waydigital",
+      "fonte": "biotecnologia",
+      "titulo_original": "Biotecnologia: Cápsula Ingerível Controla Micróbios pelo Celular",
+      "titulo_post": "Biotecnologia: Cápsula Ingerível Controla Micróbios pelo Celular",
+      "slug": "biotecnologia-capsula-ingerivel-controla-microbios-pelo-celular",
+      "categoria_id": 8,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX1wcD-z4USqpHQ9o4FxMReGpBMZk6Q7GUlNB7s8qOcSa1doVrPQ5B6eHDNRRGIVD0n7tr61QhAiJxW9O4qs3iO-67WSISjFPQg2DYFurC1Bdyy1o1nnBvo-wQ8LgSTdnEy-Jjy6U97r2RgkjY2tXc7w6OXm4Udan0L_CSs921WB373clEvdbnQd-OPTsyCRm2noTba_Rpfgp6lHDzaQXjSyo3Iov9o9VBXsEwKA64Iqke9Q5U-gHq",
+      "publicado_em": "2026-11-28T23:59:27.583277+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "cninema",
+      "fonte": "noticias_de_cinema",
+      "titulo_original": "James Bond: Luca Guadagnino Quer Assumir Futuro da Franquia 007",
+      "titulo_post": "James Bond: Luca Guadagnino Quer Assumir Futuro da Franquia 007",
+      "slug": "james-bond-luca-guadagnino-quer-assumir-futuro-da-franquia-007",
+      "categoria_id": 3,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhpRurXx-RPDAZz-phnqDc5zs_r6CtMhtJYe79YcK9h3W4xvHXlfdo3nTgM2-P-GXzaXuUktwx59DprKLcy1aYQTF3aK6nCOeVZez2jfuFT4rowgJRaN1hLW0LSKMOu1esluLgilIGVETo",
+      "publicado_em": "2026-11-29T00:01:18.776067+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "cninema",
+      "fonte": "listas_e_rankings",
+      "titulo_original": "Os 100 Melhores Filmes de Terror de Todos os Tempos: Novo Ranking",
+      "titulo_post": "Os 100 Melhores Filmes de Terror de Todos os Tempos: Novo Ranking",
+      "slug": "os-100-melhores-filmes-de-terror-de-todos-os-tempos-novo-ranking",
+      "categoria_id": 4,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp9xSzvMSPl1Bjq3VCB1c4zH1CVooMgrY7Coh4YUq3Ja1TtOQZo4wjg1OGK7DlKzYY8yUjQE52IKb5EgcSqghYi3ubOQlda3ipxXielHgetHOcoiW8Nz5Vds7nxFllYzYM-EfVfAYe45vJmF5RmFovrNU6KQwefzuIYJUjQFgNkc738Aa-xjq59LdGVXwHMCuJdWZ8",
+      "publicado_em": "2026-11-29T00:03:28.577685+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "cninema",
+      "fonte": "curiosidades_e_bastidores",
+      "titulo_original": "Bastidores de Quasímodo Revelam Segredo Histórico e Visual Marcante",
+      "titulo_post": "Bastidores de Quasímodo Revelam Segredo Histórico e Visual Marcante",
+      "slug": "bastidores-quasimodo-segredo-historico-visual-marcante",
+      "categoria_id": 6,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFblBREfgfOzaxqfRVqE9RKFX3NA7GUaAO2s7TeqvxpUyL4ApLi3MHcucdVYTZn9-NnVqtsICmVIGwbPgAlAakvjSnt8sc-c3a1lUgb2HSq1NgANX6xF0xwpbSlfvU18bAEwgdYPCtIVQs2Bwa3DPamCv4jR3X5cuM-O1sjhVsHcSWDAhLOXA==",
+      "publicado_em": "2026-11-29T00:06:01.412845+00:00",
+      "dry_run": false
+    },
+    {
+      "site": "jeitoauto",
+      "fonte": "automobilismo",
+      "titulo_original": "F1: Russell Crava Pole no Catar e Mercedes Domina Primeira Fila",
+      "titulo_post": "F1: Russell Crava Pole no Catar e Mercedes Domina Primeira Fila",
+      "slug": "f1-russell-crava-pole-no-catar-e-mercedes-domina-primeira-fila",
+      "categoria_id": 31,
+      "fonte_pesquisa_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWP2C2nPVExSSWdsnOhQ7ZPdVnV6OGbYc7WxoeHJLKGc4mx83-LPEMSjfiryqNdheDQ_NhS2oORCxEg3AEKTjtNqA3idMy-ux3dDqEx3dw",
+      "publicado_em": "2026-11-29T00:13:01.927205+00:00",
       "dry_run": false
     }
   ]
